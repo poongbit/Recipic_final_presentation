@@ -1,0 +1,94 @@
+{
+  "model": "yolo26n_fp32 (best.pt)",
+  "rule": "top-confidence box class; conf>=0.01 forced, 0.25 default",
+  "subsets": {
+    "all777": {
+      "n": 777,
+      "forced": 512,
+      "default": 480,
+      "no_box": 3,
+      "low_conf": 101
+    },
+    "valid633": {
+      "n": 633,
+      "forced": 450,
+      "default": 431,
+      "no_box": 1,
+      "low_conf": 59
+    },
+    "raw419": {
+      "n": 419,
+      "forced": 341,
+      "default": 338,
+      "no_box": 1,
+      "low_conf": 11
+    },
+    "cut214": {
+      "n": 214,
+      "forced": 109,
+      "default": 93,
+      "no_box": 0,
+      "low_conf": 48
+    },
+    "invalid144": {
+      "n": 144,
+      "forced": 62,
+      "default": 49,
+      "no_box": 2,
+      "low_conf": 42
+    }
+  },
+  "per_class_raw": {
+    "apple": {
+      "n": 78,
+      "yolo": 46,
+      "lite0": 75
+    },
+    "banana": {
+      "n": 17,
+      "yolo": 14,
+      "lite0": 16
+    },
+    "carrot": {
+      "n": 19,
+      "yolo": 18,
+      "lite0": 19
+    },
+    "corn": {
+      "n": 78,
+      "yolo": 69,
+      "lite0": 76
+    },
+    "cucumber": {
+      "n": 32,
+      "yolo": 31,
+      "lite0": 31
+    },
+    "garlic": {
+      "n": 41,
+      "yolo": 39,
+      "lite0": 38
+    },
+    "lemon": {
+      "n": 28,
+      "yolo": 21,
+      "lite0": 26
+    },
+    "onion": {
+      "n": 47,
+      "yolo": 43,
+      "lite0": 41
+    },
+    "potato": {
+      "n": 22,
+      "yolo": 14,
+      "lite0": 19
+    },
+    "tomato": {
+      "n": 57,
+      "yolo": 46,
+      "lite0": 51
+    }
+  },
+  "env": "CPU, ultralytics 8.4.218, imgsz 640"
+}
